@@ -21,3 +21,5 @@ arm64(??? x86Android或许也可以),Android
 3.  提交代码
 4.  新建 Pull Request
 
+# 写另一个依赖的项目去了，最近不会更
+
